@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0a0a1a;
+    color: #f0f0f0;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #1a1a3a, #0a0a1a);
+    padding: 2rem 0;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    border-bottom: 2px solid #42b4ca;
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin-bottom: 0.5rem;
+    color: #42b4ca;
+    text-shadow: 0 0 10px rgba(66, 180, 202, 0.7);
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #97ce4c;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background-color: rgba(26, 26, 58, 0.7);
+    border-radius: 10px;
+    border-left: 4px solid #97ce4c;
+}
+
+.intro p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+button {
+    background-color: #42b4ca;
+    color: #0a0a1a;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+button:hover {
+    background-color: #97ce4c;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+#searchInput {
+    padding: 0.8rem 1.2rem;
+    border-radius: 30px 0 0 30px;
+    border: none;
+    width: 300px;
+    font-size: 1rem;
+    background-color: #1a1a3a;
+    color: #f0f0f0;
+    border: 2px solid #42b4ca;
+    border-right: none;
+}
+
+#searchButton {
+    border-radius: 0 30px 30px 0;
+    padding: 0.8rem 1.5rem;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.card {
+    background: linear-gradient(145deg, #1a1a3a, #0f0f2a);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #2a2a5a;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+}
+
+.card-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-bottom: 3px solid #42b4ca;
+}
+
+.card-content {
+    padding: 1.5rem;
+}
+
+.card-name {
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+    color: #97ce4c;
+    border-bottom: 1px solid #2a2a5a;
+    padding-bottom: 0.5rem;
+}
+
+.card-info {
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.card-info span {
+    font-weight: bold;
+    color: #42b4ca;
+    margin-right: 0.5rem;
+}
+
+.status-indicator {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 0.5rem;
+}
+
+.status-alive {
+    background-color: #97ce4c;
+}
+
+.status-dead {
+    background-color: #e74c3c;
+}
+
+.status-unknown {
+    background-color: #f39c12;
+}
+
+.loading {
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 2rem 0;
+    color: #42b4ca;
+}
+
+.error {
+    text-align: center;
+    color: #e74c3c;
+    background-color: rgba(231, 76, 60, 0.1);
+    padding: 1rem;
+    border-radius: 10px;
+    margin: 2rem 0;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+    background-color: #1a1a3a;
+    border-top: 2px solid #42b4ca;
+}
+
+@media (max-width: 768px) {
+    .cards-container {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+    
+    h1 {
+        font-size: 2.2rem;
+    }
+    
+    .controls {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    button {
+        width: 200px;
+    }
+    
+    #searchInput {
+        width: 200px;
+    }
+}
